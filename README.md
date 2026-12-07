@@ -27,9 +27,9 @@ Built-in: itertools
 
 External: pandas, numpy, matplotlib
 
-## Reminders
-1. When asked for a driver or constructor name, input the first three letters of their name in all caps. (e.g. LEC, VER, RBR)
-2. When asked for input on points progression, type in the points scored by the driver or constructor in each race. Use a space as separator between the points. (e.g. 12 13 4 2 -2)
+## Instructions
+1. When asked for competitor name, input the first three letters of the driver or constructor name in all caps. (e.g., LEC, VER, RBR, VRB)
+2. When asked for points progression, input the points they scored per race in chronological order. Use a space as separator between the points. (e.g., 12 13 4 2 -2)
 
 ## License
 This project is licensed under the MIT License - see the LICENSE file for details.
