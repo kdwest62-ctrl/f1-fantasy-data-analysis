@@ -1,5 +1,5 @@
 # F1-Fantasy-Data-Analysis
-A Python data analysis project created to help F1 Fantasy players choose the best performing drivers and constructors.
+The mission is to help fellow F1 Fantasy players assemble their teams.
 
 ## Overview
 This project contains four notebooks:
