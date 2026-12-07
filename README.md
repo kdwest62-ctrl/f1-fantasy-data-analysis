@@ -18,7 +18,9 @@ This project contains four notebooks:
 Google Colab
 
 ## Requirements
-Google account
+1. Google account
+
+2. Basic know-how in using Colab
 
 ## Libraries
 Built-in: itertools
