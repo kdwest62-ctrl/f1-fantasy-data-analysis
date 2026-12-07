@@ -25,7 +25,7 @@ Google Colab
 ## Libraries
 Built-in: itertools
 
-External: NumPy, Matplotlib
+External: pandas, numpy, matplotlib
 
 ## Reminders
 1. When asked for a driver or constructor name, input the first three letters of their name in all caps. (e.g. LEC, VER, RBR)
