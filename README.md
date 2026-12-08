@@ -12,7 +12,7 @@ As an F1 Fantasy player myself, I know how hard it is to select drivers and cons
 
 4. head-to-head: F1 is all about finding the best drivers. To do so, you need to compare total fantasy points, average points per race, form, and scoring consistency.
 
-5. probability: build your team based on how much a driver is likely to score.
+5. probability: build your team based on how much a driver or constructor is likely to score.
 
 ## Environment
 Google Colab
